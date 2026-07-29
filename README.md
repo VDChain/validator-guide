@@ -9,8 +9,8 @@ curl -sL https://github.com/VDChain/validator-guide/releases/download/v1.0.0/ins
 
 | Parameter | Value |
 |-----------|-------|
-| Chain ID | vdchain_882022-1 |
-| EVM Chain ID | 882022 |
+| Chain ID | vdchain_882026-1 |
+| EVM Chain ID | 882026 |
 | Symbol | VDC |
 | Seed Node | 45637d747f3350c30780e39812d38bfd6b428c48@185.209.223.207:26656 |
 | RPC | https://rpc.vdscan.io |
